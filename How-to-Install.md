@@ -4,7 +4,7 @@
 1. Locate the PHP extensions directory: You need to find the directory where PHP extensions are stored. Typically, the default extensions directory is /usr/lib/php/extensions for Linux-based systems.
 
 2. Copy the .so file to the PHP extensions directory: Copy the .so file of the extension to the PHP extensions directory. You may need superuser (sudo) privileges to do this, depending on the target directory.
-3. Enable the extension in the PHP configuration file: To have PHP load the extension, you need to enable it in the PHP configuration file (php.ini). Add a line to the php.ini file that loads the extension. For example:
+3. Enable the extension in the PHP configuration file: To have PHP load the extension, you need to enable it in the PHP configuration file. Add a line to the php.ini file that loads the extension. For example:
 ini
 
 Copy code
