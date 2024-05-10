@@ -20,6 +20,10 @@ Flist in string Ex:
 `1    PIN_FLD_ADDRESS      STR [0] "Test Street2, 100"`<br>
 `1    PIN_FLD_CANON_COMPANY      STR [0] "Company teste2"`<br>
 
+## Error Return:
+
+NULL
+
 ## Basic Example:
 
 `$xml = "<PCM_CLIENT><PIN_FLD_POID>0.0.0.1 /bill 276565</PIN_FLD_POID>\`<br>
