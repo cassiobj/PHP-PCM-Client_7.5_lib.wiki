@@ -9,12 +9,8 @@ ini
 
 Copy code
 
-extension=pcmm_client.so
+`extension=pcmm_client.so`
 
 If youre running PHP under some web server
 
-4. Restart the web server or PHP-FPM: After making these changes, you'll need to restart the web server (such as Apache or Nginx) or PHP-FPM for the changes to take effect.
-
-Verify that the extension is loaded: After restarting the server, you can verify that the extension was loaded correctly using the php -m command to list all extensions loaded by PHP.
-
-Please note that the procedure may vary depending on the operating system and PHP installation you are using. Make sure to follow the specific instructions for your environment. Also, be cautious when installing extensions from untrusted sources as they may pose a security risk to your system.
+4. Restart the web server or PHP-FPM: After making these changes, you'll need to restart the web server (such as Apache or Nginx) or PHP-FPM for the changes to take effect.  Verify that the extension is loaded: After restarting the server, you can verify that the extension was loaded correctly using the php -m command to list all extensions loaded by PHP. Please note that the procedure may vary depending on the operating system and PHP installation you are using. Make sure to follow the specific instructions for your environment. Also, be cautious when installing extensions from untrusted sources as they may pose a security risk to your system.
