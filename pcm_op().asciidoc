@@ -9,7 +9,8 @@ pcm_op(<opcode_numer or definition>, <flist in string format>)
 
 String XML format Ex:
 
-`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<pre>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <PCM_CLIENT>
         <PIN_FLD_POID>0.0.0.1 /search -1 0</PIN_FLD_POID>
         <PIN_FLD_RESULTS elem="0">
@@ -65,7 +66,8 @@ String XML format Ex:
                 <PIN_FLD_DISCOUNT>0</PIN_FLD_DISCOUNT>
                 <PIN_FLD_ACCOUNT_NO>0.0.0.1-159593</PIN_FLD_ACCOUNT_NO>
         </PIN_FLD_RESULTS>
-</PCM_CLIENT>`
+</PCM_CLIENT>
+<pre>
 
 ## Error Return:
 
