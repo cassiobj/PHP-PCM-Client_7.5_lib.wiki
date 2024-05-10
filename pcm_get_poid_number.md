@@ -1,0 +1,18 @@
+# pcm_get_poid_number
+Retrieve id from complete poid string
+
+## Syntax:
+
+pcm_op(<complete poid in string format>)
+
+## Returns:
+
+Long number(poid_id0)
+
+
+## Basic Example:
+
+`$id = pcm_get_poid_number("0.0.0.1 /balance_group 158441 0");`<br>
+`echo $id;`<br>
+
+158441 
