@@ -67,7 +67,9 @@ String XML format Ex:
         </PIN_FLD_RESULTS>
 </PCM_CLIENT>`
 
+## Error Return:
 
+NULL
 
 ## Basic Example:
 
