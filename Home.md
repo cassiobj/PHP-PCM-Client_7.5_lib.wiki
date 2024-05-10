@@ -1,4 +1,4 @@
-# Welcome to the PHP-PCM-Client_7.5_lib Wiki
+# Welcome PHP-PCM-Client_7.5_lib Wiki
 
 ## Introduction
 
