@@ -3,7 +3,7 @@ Retrieve id from complete poid string
 
 ## Syntax:
 
-pcm_op(<complete poid in string format>)
+pcm_get_poid_number(<complete poid in string format>)
 
 ## Returns:
 
