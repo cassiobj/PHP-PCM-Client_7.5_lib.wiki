@@ -9,6 +9,10 @@ pcm_get_poid_type(<complete poid in string format>)
 
 String(class or type)
 
+## Error Return:
+
+NULL
+
 ## Basic Example:
 
 `$type = pcm_get_poid_type("0.0.0.1 /balance_group 158441 0");`<br>
