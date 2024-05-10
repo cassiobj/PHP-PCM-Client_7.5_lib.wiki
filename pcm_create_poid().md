@@ -9,6 +9,9 @@ pcm_create_poid(<database number in long format>, <type ou class>, <id>)
 
 string(complete poid number)
 
+## Error Return:
+
+NULL
 
 ## Basic Example:
 
