@@ -9,6 +9,9 @@ pcm_get_poid_number(<complete poid in string format>)
 
 Long number(poid_id0)
 
+## Error Return:
+
+NULL
 
 ## Basic Example:
 
