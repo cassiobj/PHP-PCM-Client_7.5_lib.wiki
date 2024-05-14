@@ -3,8 +3,8 @@
 
 Just like in Oracle BRM custom processes in C/C++, to use custom fields and opcodes, you will convert the custom_flds.h and custom_ops.h custom files in the same way and set the data in the pin.conf file.
 
-**IMPORTANT**
-Number of opcode or field must be less or equal than 9999999(7 digits).
+**IMPORTANT**<br>
+Number of opcode or field must be less or equal than 9999999(7 digits).<br>
 Max size for field or opcode name is 60 characters.
 
 ## parse_phppcm_custom_ops_fdls.pl
