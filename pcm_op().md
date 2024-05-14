@@ -3,7 +3,7 @@ Function to call a opcode
 
 ## Syntax:
 
-pcm_op(<opcode_numer or definition>, <flist in string format>)
+pcm_op(<opcode_numer or definition>, <flist in string format>, [PCM_FLAG])
 
 ## Returns:
 
@@ -85,7 +85,10 @@ NULL
 
 ## Example for call a custom opcode:
 
-`define('CUSTOM_PCM_OPCODE', 30221);`
 
-`$xml_str = pcm_op(CUSTOM_PCM_OPCODE, "0 PIN_FLD_POID       POID [0] 0.0.0.1 /account 159593 99\n");`
+`$xml_str = pcm_op(pcm_get_custom_opcode(CUSTOM_PCM_OPCODE), "0 PIN_FLD_POID       POID [0] 0.0.0.1 /account 159593 99\n");`
+
+## Example for call with optional PCM Flag:
+
+`$xml_str = pcm_op(PCM_OP_READ_OBJ, "0 PIN_FLD_POID       POID [0] 0.0.0.1 /account 159593 99\n", PCM_OPFLG_NO_DESCEND);`
 
