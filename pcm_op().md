@@ -3,7 +3,7 @@ Function to call a opcode
 
 ## Syntax:
 
-pcm_op(<opcode_numer or definition>, <flist in string format>, [PCM_FLAG])
+pcm_op(< opcode_numer or definition >, < flist in string format >, [PCM_FLAG])
 
 ## Returns:
 
