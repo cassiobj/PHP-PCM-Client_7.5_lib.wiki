@@ -39,7 +39,7 @@ String XML format Ex:
 `                        <PIN_FLD_SALUTATION>Mr</PIN_FLD_SALUTATION>`<br>
 `                        <PIN_FLD_FIRST_NAME>John</PIN_FLD_FIRST_NAME>`<br>
 `                        <PIN_FLD_MIDDLE_NAME>D</PIN_FLD_MIDDLE_NAME>`<br>
-`                        <PIN_FLD_LAST_NAME>Dee</PIN_FLD_LAST_NAME>`<br>
+`                        <PIN_FLD_LAST_NAME>Doe</PIN_FLD_LAST_NAME>`<br>
 `                        <PIN_FLD_COMPANY></PIN_FLD_COMPANY>`<br>
 `                </PIN_FLD_NAMEINFO>`<br>
 `        </PIN_FLD_RESULTS>`<br>
