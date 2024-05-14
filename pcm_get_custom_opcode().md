@@ -8,10 +8,9 @@ pcm_get_custom_opcode(<Custom Opcode Name in string format>)
 ## Returns:
 
 Number of Opcode
+or
+-1 for invalid
 
-## Error Return:
-
--1
 
 ## Examples:
 <pre>
