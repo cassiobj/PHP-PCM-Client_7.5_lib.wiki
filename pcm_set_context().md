@@ -24,7 +24,7 @@ Database = Database Number
 <pre>
 
 // if pcm_set_context wasnt set before, the pcm_op will connect automatically using 0 context array position (or pointer)
-$ar_items = pcm_op(PCM_OP_AR_GET_BILL_ITEMS, "0 PIN_FLD_POID       POID [0] 0.0.0.1 /account 159593 99\n
+$xml_ar_items = pcm_op(PCM_OP_AR_GET_BILL_ITEMS, "0 PIN_FLD_POID       POID [0] 0.0.0.1 /account 159593 99\n
 0 PIN_FLD_AR_BILLINFO_OBJ   POID [0] 0.0.0.1 /billinfo 156905 220\n
 0 PIN_FLD_INCLUDE_CHILDREN    INT [0] 1\n
 0 PIN_FLD_STATUS ENUM [0] 6\n");
@@ -38,7 +38,7 @@ $ar_items = pcm_op(PCM_OP_AR_GET_BILL_ITEMS, "0 PIN_FLD_POID       POID [0] 0.0.
 // connecting in invoice CM
 pcm_set_context(1, 393217 ); // database number for invoice cm
 
-$xml_str = pcm_op(PCM_OP_READ_OBJ, "0 PIN_FLD_POID       POID [0] 0.0.0.1 /invoice 226060 0", 0);
+$xml_invoice = pcm_op(PCM_OP_READ_OBJ, "0 PIN_FLD_POID       POID [0] 0.0.0.1 /invoice 226060 0", 0);
 
 // switching back for main connection
 pcm_set_context(0); 
