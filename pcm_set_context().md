@@ -8,7 +8,7 @@ Switch pointer context to connect with additional instance of Connection Manager
 
 pcm_set_context(<pointer>, [DATABASE])
 
-pointer = value between 0 and 15
+pointer = value between 0 and 15<br>
 Database = Database Number
 
 ## Returns:
