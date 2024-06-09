@@ -73,15 +73,31 @@ String XML format Ex:
 
 NULL
 
-## Basic Example:
+## Basic Example using string flist:
 
-`$xml_str = pcm_op(PCM_OP_AR_GET_BILL_ITEMS, "0 PIN_FLD_POID       POID [0] 0.0.0.1 /account 159593 99\n`
+<pre>
+$xml_str = pcm_op(PCM_OP_AR_GET_BILL_ITEMS, "0 PIN_FLD_POID       POID [0] 0.0.0.1 /account 159593 99\n
+0 PIN_FLD_AR_BILLINFO_OBJ   POID [0] 0.0.0.1 /billinfo 156905 220\n
+0 PIN_FLD_INCLUDE_CHILDREN    INT [0] 1\n
+0 PIN_FLD_STATUS ENUM [0] 6\n");
+</pre>
 
-`0 PIN_FLD_AR_BILLINFO_OBJ   POID [0] 0.0.0.1 /billinfo 156905 220\n`
+## Basic Example using array flist:
 
-`0 PIN_FLD_INCLUDE_CHILDREN    INT [0] 1\n`
+<pre>
+$data = [
+    "PIN_FLD_POID" => "0.0.0.1 /account 159593 0",    
+    "PIN_FLD_ARGS" => [
+        [
+            "PIN_FLD_BILL_OBJ" => "0.0.0.1 /bill 199707 5",
+            "PIN_FLD_DUE_T" => 1746158467
+        ]
+    ]
+];
 
-`0 PIN_FLD_STATUS ENUM [0] 6\n");`
+$xml_return = pcm_op( pcm_get_custom_opcode("C_OP_CHANGE_DOM") , $data , 0);
+</pre>
+
 
 ## Example for call a custom opcode:
 
