@@ -22,7 +22,7 @@ You can concatenate custom_flds.h and custom_flds.h into one single file to conv
 **Example:**
 <pre>
 cat custom_flds.h custom_ops.h > prov.h
-parse_custom_ops_fields.pl -I prov.h -O custom_flds_ops.csv
+parse_phppcm_custom_ops_fdls.pl -I prov.h -O custom_flds_ops.csv
 </pre>
 
 ## Setting custom fields and opcodes table file into pin.conf
